@@ -258,7 +258,142 @@ SUV、四驱越野车、高性能车、冬季运动车型
 轿车、旅行车、豪华SUV、适合长途旅行的车型
 
 ### 3. 城市氛围场景
-（待填充）
+
+#### 3.1 城市雨夜霓虹 / Urban Rain Night with Neon
+
+**环境设定**
+- 地点：繁华商业区街道，霓虹灯密集
+- 时间：深夜（晚上9点后）
+- 天气：雨后或小雨，湿润路面产生镜面反射
+
+**光照参数**
+- 主光源：多色霓虹灯（红2800K、蓝12000K、紫/绿混合），高饱和色彩
+- 辅助光：街灯暖黄光，2500-3000K，提供基础照明
+- 环境光：湿润地面的镜面反射，倍增所有光源，创造赛博朋克氛围
+
+**情绪关键词**
+神秘前卫、赛博朋克、都市夜色、视觉冲击
+
+**Prompt模板**
+[Car model] on wet urban street at night, vibrant neon lights (red 2800K, blue 12000K, purple and green mixed) reflecting on rain-soaked pavement creating mirror effect, cyberpunk atmosphere with high color saturation, warm street lamps (2500-3000K) providing ambient glow, bokeh light effects from background city lights, cinematic blade-runner aesthetic, mysterious and futuristic mood, strong color contrast, urban nightlife energy, reflections doubling all light sources
+
+**适用车型**
+跑车、豪华轿车、性能车、概念车
+
+---
+
+#### 3.2 摩天楼顶黄昏 / Skyscraper Rooftop Sunset
+
+**环境设定**
+- 地点：高层建筑停车场或观景平台，城市天际线背景
+- 时间：日落时分（黄金时刻晚期）
+- 天气：晴朗，城市灯光开始点亮
+
+**光照参数**
+- 主光源：地平线夕阳余晖，2500-3500K，暖橙色侧光
+- 辅助光：天空蓝调渐变光，6000-8000K，冷暖对比
+- 环境光：城市建筑玻璃反射的混合光，4000-5000K，营造都市氛围
+
+**情绪关键词**
+高端都市、成功俯瞰、现代奢华、黄金时刻
+
+**Prompt模板**
+[Car model] on skyscraper rooftop parking at sunset, dramatic city skyline in background with buildings starting to light up, golden hour sun (2500-3500K) creating warm sidelight against cool blue twilight sky (6000-8000K), glass building reflections adding urban complexity, sense of achievement and luxury, elevated perspective overlooking metropolis, cinematic urban landscape, cool-warm color contrast, modern and sophisticated atmosphere, high-end lifestyle photography
+
+**适用车型**
+豪华轿车、高端SUV、行政轿车、GT跑车
+
+---
+
+#### 3.3 地下车库 / Underground Parking
+
+**环境设定**
+- 地点：现代地下停车场，混凝土结构
+- 时间：任意时间（封闭环境）
+- 天气：N/A（室内环境）
+
+**光照参数**
+- 主光源：荧光灯带，4000-5000K，顶部线性照明，创建平行光影
+- 辅助光：车辆自身灯光，5500-6500K（LED），局部强光
+- 环境光：混凝土墙面反射的冷色调光线，整体偏绿青色
+
+**情绪关键词**
+工业冷峻、都市地下、电影氛围、现代感
+
+**Prompt模板**
+[Car model] in modern underground parking garage, linear fluorescent lighting (4000-5000K) creating parallel shadows and industrial atmosphere, concrete pillars and walls with cold color reflections, car's own LED lights (5500-6500K) providing additional dramatic lighting, slightly greenish-cyan ambient tone, cinematic underground aesthetic, modern urban setting, dramatic shadows and highlights, sense of anticipation and mystery, movie scene atmosphere
+
+**适用车型**
+跑车、性能车、都市SUV、电动车
+
+---
+
+#### 3.4 都市街景路口 / Urban Street Intersection
+
+**环境设定**
+- 地点：繁忙城市十字路口，高楼环绕
+- 时间：蓝调时刻或夜晚
+- 天气：晴朗，城市灯光全开
+
+**光照参数**
+- 主光源：街道LED路灯，4000-5000K，多点顶部照明
+- 辅助光：交通信号灯（红绿黄），周边商铺灯光，多色混合
+- 环境光：建筑立面照明、广告牌光，营造繁华都市氛围
+
+**情绪关键词**
+都市繁华、动感活力、现代生活、城市脉搏
+
+**Prompt模板**
+[Car model] at busy urban intersection during blue hour, multiple LED street lights (4000-5000K) creating layered illumination, traffic signals (red, yellow, green) adding color accents, surrounding building facade lighting and illuminated shop windows, sense of urban energy and modern life, city pulse and movement, light trails from other vehicles (long exposure effect), contemporary metropolitan atmosphere, dynamic and vibrant mood, urban lifestyle photography
+
+**适用车型**
+轿车、都市SUV、电动车、紧凑型车
+
+---
+
+#### 3.5 现代建筑立面 / Modern Architecture Facade
+
+**环境设定**
+- 地点：标志性现代建筑前广场
+- 时间：傍晚至夜晚，建筑照明开启
+- 天气：晴朗，适合拍摄建筑灯光
+
+**光照参数**
+- 主光源：建筑立面照明，4500-6500K，大面积均匀光源
+- 辅助光：广场地面灯光，5000K，底部补光
+- 环境光：建筑玻璃幕墙反射的复杂光线，创造几何图案
+
+**情绪关键词**
+现代设计、建筑美学、科技前沿、对称平衡
+
+**Prompt模板**
+[Car model] positioned in front of illuminated modern architecture at twilight, building facade lighting (4500-6500K) creating large even light source, glass curtain wall reflections adding geometric patterns, symmetrical composition emphasizing design harmony, plaza ground lighting providing balanced fill, contemporary and sophisticated atmosphere, architectural photography aesthetic, clean lines and modern aesthetics, sense of innovation and technology, professional corporate environment
+
+**适用车型**
+豪华轿车、电动车、概念车、商务车型
+
+---
+
+#### 3.6 隧道光轨 / Tunnel Light Trails
+
+**环境设定**
+- 地点：城市隧道内部
+- 时间：夜晚或任意时间（隧道内）
+- 天气：N/A（室内环境）
+
+**光照参数**
+- 主光源：隧道顶部线性灯带，4000-5000K，形成透视消失点
+- 辅助光：车辆尾灯光轨（长曝光），红色2800K，创造动感
+- 环境光：隧道墙面瓷砖反射的橙黄色调，增强速度感
+
+**情绪关键词**
+速度激情、动感张力、穿越感、未来科技
+
+**Prompt模板**
+[Car model] in urban tunnel with perspective vanishing point, linear ceiling lights (4000-5000K) creating strong leading lines, long exposure light trails from other vehicles (red taillights 2800K, white headlights 5500K), sense of speed and motion, tunnel wall tile reflections with slight orange-yellow tone, dynamic and energetic atmosphere, cinematic motion photography, futuristic transit feel, streaking lights emphasizing movement, thrilling and fast-paced mood
+
+**适用车型**
+跑车、性能车、运动轿车、高性能SUV
 
 ### 4. 特殊场景（可选）
 （待填充）
